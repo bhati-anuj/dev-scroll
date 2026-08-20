@@ -1,0 +1,141 @@
+{
+  "name": "dev-scroll",
+  "displayName": "Dev Scroll",
+  "description": "A calm, infinite feed of short, sourced tech news, research and developer facts for the minutes your AI agent is busy.",
+  "version": "0.1.0",
+  "publisher": "devscroll",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "news",
+    "feed",
+    "hacker news",
+    "arxiv",
+    "developer"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "devScroll",
+          "title": "Dev Scroll",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+        "devScroll": [
+        {
+          "id": "devScroll.feed",
+          "name": "Feed",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "devScroll.open",
+        "title": "Open",
+        "category": "Dev Scroll"
+      },
+      {
+        "command": "devScroll.next",
+        "title": "Next Story",
+        "category": "Dev Scroll"
+      },
+      {
+        "command": "devScroll.previous",
+        "title": "Previous Story",
+        "category": "Dev Scroll"
+      },
+      {
+        "command": "devScroll.refresh",
+        "title": "Refresh",
+        "category": "Dev Scroll"
+      },
+      {
+          "command": "devScroll.openSource",
+        "title": "Open Source of Current Story",
+        "category": "Dev Scroll"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "devScroll.refresh",
+          "when": "view == devScroll.feed",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Dev Scroll",
+      "properties": {
+        "devScroll.enableNetwork": {
+          "type": "boolean",
+          "default": true,
+          "description": "Fetch live content from Hacker News, arXiv and GitHub. When disabled, only bundled offline facts are shown."
+        },
+        "devScroll.categories": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "ai",
+              "programming",
+              "software-engineering",
+              "web",
+              "open-source",
+              "cloud",
+              "databases",
+              "security",
+              "devtools",
+              "computer-science",
+              "research",
+              "industry",
+              "fun"
+            ]
+          },
+          "default": [],
+          "description": "Only show these categories. Leave empty to show all."
+        },
+        "devScroll.includeMemes": {
+          "type": "boolean",
+          "default": true,
+          "description": "Occasionally mix in a short developer meme (roughly one in ten items)."
+        },
+        "devScroll.cacheTtlMinutes": {
+          "type": "number",
+          "default": 360,
+          "minimum": 5,
+          "description": "How long the first page of content stays fresh before it is refetched on open."
+        },
+          "devScroll.pageSize": {
+          "type": "number",
+          "default": 20,
+          "minimum": 5,
+          "maximum": 50,
+          "description": "How many items to load per page as you scroll."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  }
+}

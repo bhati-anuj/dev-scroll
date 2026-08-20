@@ -1,0 +1,62 @@
+[
+  {
+    "id": "meme:almost-done",
+    "title": "\"Almost done\"",
+    "summary": "Your agent, 4 minutes ago.\n\n    [ ############------ ] 68%\n    > installing dependencies\n\nStill 68%."
+  },
+  {
+    "id": "meme:works-on-my-machine",
+    "title": "It works on my machine",
+    "summary": "Then we ship your machine.\n\n    FROM ubuntu:22.04\n    # 47 layers later\n    CMD [\"./run.sh\"]"
+  },
+  {
+    "id": "meme:two-states",
+    "title": "The two states of debugging",
+    "summary": "1. This should not work, but it does.\n2. This should work, but it does not.\n\nNo third state has ever been observed."
+  },
+  {
+    "id": "meme:rubber-duck",
+    "title": "Rubber duck debugging, 2026 edition",
+    "summary": "You explain the bug to the AI in careful detail.\n\nHalfway through the second paragraph you spot it yourself.\n\nYou close the tab quietly."
+  },
+  {
+    "id": "meme:quick-fix",
+    "title": "Estimated: 5 minutes",
+    "summary": "    git diff --stat\n    142 files changed, 3311 insertions(+)\n\nThe five minutes were the requirements."
+  },
+  {
+    "id": "meme:regex",
+    "title": "The regex lifecycle",
+    "summary": "Monday: writes a regex, feels powerful.\nThursday: reads the regex, feels nothing.\nFriday: rewrites it as a loop."
+  },
+  {
+    "id": "meme:cache",
+    "title": "Sixty percent of bugs",
+    "summary": "    $ rm -rf node_modules\n    $ npm install\n\n    Fixed. Root cause: unknown, permanently."
+  },
+  {
+    "id": "meme:one-more-test",
+    "title": "CI, on the seventh attempt",
+    "summary": "    ✓ 214 passed\n    ✗ 1 flaky\n\nRe-run job. Now a different one is flaky. Both tests are fine, allegedly."
+  },
+  {
+    "id": "meme:todo",
+    "title": "Archaeological find",
+    "summary": "    // TODO: remove this hack before launch\n\n    git blame: 6 years ago\n\nThe product launched. Twice."
+  },
+  {
+    "id": "meme:naming",
+    "title": "data2_final_v3",
+    "summary": "Naming is genuinely one of the two hard problems in computer science.\n\nThis is why utils.ts exists in every repository ever written."
+  },
+  {
+    "id": "meme:standup",
+    "title": "Yesterday, today, blockers",
+    "summary": "Yesterday: waited on the agent.\nToday: waiting on the agent.\nBlockers: reading tech news, apparently productively."
+  },
+  {
+    "id": "meme:merge-conflict",
+    "title": "The merge conflict",
+    "summary": "    <<<<<<< HEAD\n    both of you were right\n    =======\n    neither approach was needed\n    >>>>>>> feature/refactor"
+  }
+]

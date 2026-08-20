@@ -1,0 +1,551 @@
+[
+  {
+    "id": "fact:git-origin",
+    "category": "devtools",
+    "title": "Git was written in a matter of days in 2005",
+    "summary": "Linus Torvalds began Git in April 2005 after the Linux kernel project lost access to the proprietary BitKeeper system it had been using. The design goals were speed, strong safeguards against corruption, and full distributed workflows.",
+    "whyItMatters": "Git's content-addressed object model is the reason branches are cheap and history is tamper-evident.",
+    "sourceName": "Git SCM Book",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git"
+  },
+  {
+    "id": "fact:javascript-ten-days",
+    "category": "web",
+    "title": "JavaScript's first prototype took about ten days",
+    "summary": "Brendan Eich built the original prototype of the language at Netscape in May 1995 under intense schedule pressure. It shipped as LiveScript before being renamed JavaScript for marketing reasons.",
+    "whyItMatters": "Several enduring quirks, including type coercion rules, trace directly back to that compressed schedule.",
+    "sourceName": "Brendan Eich",
+    "sourceUrl": "https://brendaneich.com/2008/04/popularity/"
+  },
+  {
+    "id": "fact:python-name",
+    "category": "programming",
+    "title": "Python is named after Monty Python, not the snake",
+    "summary": "Guido van Rossum was reading scripts from Monty Python's Flying Circus while starting the project and wanted a short, slightly irreverent name. The official FAQ confirms the reptile association is a later accident.",
+    "whyItMatters": "It explains why 'spam' and 'eggs' appear instead of 'foo' and 'bar' throughout Python documentation.",
+    "sourceName": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/faq/general.html#why-is-it-called-python"
+  },
+  {
+    "id": "fact:first-bug",
+    "category": "computer-science",
+    "title": "The original computer bug is preserved in a museum",
+    "summary": "In 1947, operators of the Harvard Mark II found a moth trapped in relay 70 and taped it into the logbook with the note 'first actual case of bug being found'. The page is held by the Smithsonian.",
+    "whyItMatters": "The wording shows 'bug' was already established engineering slang, and the team was joking about finding a literal one.",
+    "sourceName": "Smithsonian",
+    "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_334663"
+  },
+  {
+    "id": "fact:teapot",
+    "category": "web",
+    "title": "HTTP 418 'I'm a teapot' comes from a real RFC",
+    "summary": "RFC 2324 defined the Hyper Text Coffee Pot Control Protocol as an April Fools' publication in 1998. It specifies that a teapot asked to brew coffee must return status code 418.",
+    "whyItMatters": "Many HTTP libraries still implement the code, which is a useful reminder that specs and reality diverge.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc2324"
+  },
+  {
+    "id": "fact:loopback",
+    "category": "computer-science",
+    "title": "The entire 127.0.0.0/8 block is reserved for loopback",
+    "summary": "RFC 1122 reserves over sixteen million addresses for the local host, not just 127.0.0.1. Any address in the range loops back to the same machine.",
+    "whyItMatters": "You can bind local services to distinct loopback addresses such as 127.0.0.2 to avoid port collisions.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc1122"
+  },
+  {
+    "id": "fact:unix-epoch",
+    "category": "computer-science",
+    "title": "Unix time ignores leap seconds by definition",
+    "summary": "POSIX defines seconds since the epoch using a formula that assumes every day contains exactly 86,400 seconds. Real leap seconds are therefore absorbed rather than represented.",
+    "whyItMatters": "Unix timestamps are not a true count of elapsed physical seconds, which matters for precise interval math.",
+    "sourceName": "The Open Group",
+    "sourceUrl": "https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap04.html"
+  },
+  {
+    "id": "fact:sqlite-public-domain",
+    "category": "databases",
+    "title": "SQLite's source code is in the public domain",
+    "summary": "Rather than using a permissive license, the SQLite authors disclaimed copyright entirely. Contributors sign affidavits, and the project sells optional licences for jurisdictions that do not recognise public domain dedication.",
+    "whyItMatters": "It removes attribution and compliance burden completely, which is part of why SQLite is embedded almost everywhere.",
+    "sourceName": "SQLite",
+    "sourceUrl": "https://www.sqlite.org/copyright.html"
+  },
+  {
+    "id": "fact:sqlite-deployed",
+    "category": "databases",
+    "title": "SQLite is likely the most deployed database engine on earth",
+    "summary": "The project estimates over one trillion active databases, driven by inclusion in Android, iOS, Windows, macOS, most browsers, and countless embedded devices. Every phone typically carries hundreds of SQLite databases.",
+    "whyItMatters": "A single-file, zero-configuration database is often a better default than a networked server.",
+    "sourceName": "SQLite",
+    "sourceUrl": "https://www.sqlite.org/mostdeployed.html"
+  },
+  {
+    "id": "fact:postgres-history",
+    "category": "databases",
+    "title": "PostgreSQL descends from a 1986 Berkeley research project",
+    "summary": "POSTGRES began under Michael Stonebraker at UC Berkeley as a successor to Ingres. SQL support arrived in 1994, and the open source project was renamed PostgreSQL in 1996.",
+    "whyItMatters": "Its extensibility model, including custom types and index methods, was a research goal from the very beginning.",
+    "sourceName": "PostgreSQL",
+    "sourceUrl": "https://www.postgresql.org/docs/current/history.html"
+  },
+  {
+    "id": "fact:utf8-placemat",
+    "category": "computer-science",
+    "title": "UTF-8 was sketched on a diner placemat",
+    "summary": "Ken Thompson and Rob Pike designed the encoding in September 1992 during a meal, then implemented it across Plan 9 within days. The self-synchronising design lets a decoder recover from any byte position.",
+    "whyItMatters": "Backwards compatibility with ASCII is why UTF-8 won over competing encodings on the web.",
+    "sourceName": "Rob Pike",
+    "sourceUrl": "https://www.cl.cam.ac.uk/~mgk25/ucs/utf-8-history.txt"
+  },
+  {
+    "id": "fact:null-mistake",
+    "category": "programming",
+    "title": "The inventor of null called it his billion-dollar mistake",
+    "summary": "Tony Hoare introduced null references in ALGOL W in 1965 because it was easy to implement. He later apologised publicly, estimating the cost of the resulting errors in the billions.",
+    "whyItMatters": "Option and Result types in Rust, Swift, and Kotlin exist specifically to close this hole.",
+    "sourceName": "InfoQ",
+    "sourceUrl": "https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-Tony-Hoare/"
+  },
+  {
+    "id": "fact:first-website",
+    "category": "web",
+    "title": "The world's first website is still online",
+    "summary": "CERN restored the original page describing the WorldWideWeb project at its initial address. It is plain HTML with no styling and loads instantly.",
+    "whyItMatters": "It is a working demonstration of how durable simple, standards-based HTML turns out to be.",
+    "sourceName": "CERN",
+    "sourceUrl": "https://info.cern.ch/hypertext/WWW/TheProject.html"
+  },
+  {
+    "id": "fact:ada-lovelace",
+    "category": "computer-science",
+    "title": "The first published algorithm predates computers by a century",
+    "summary": "In 1843 Ada Lovelace annotated a translation of a paper on Charles Babbage's Analytical Engine, adding a method for computing Bernoulli numbers. The machine itself was never completed.",
+    "whyItMatters": "Her notes also anticipated that such machines could manipulate symbols generally, not just numbers.",
+    "sourceName": "Computer History Museum",
+    "sourceUrl": "https://www.computerhistory.org/babbage/adalovelace/"
+  },
+  {
+    "id": "fact:c-origin",
+    "category": "programming",
+    "title": "C was created to make Unix portable",
+    "summary": "Dennis Ritchie developed C at Bell Labs between 1969 and 1973, evolving it from B. Rewriting Unix in C let the operating system move between machine architectures.",
+    "whyItMatters": "Nearly every language you use today is implemented in, or interoperates through, C.",
+    "sourceName": "Bell Labs",
+    "sourceUrl": "https://www.bell-labs.com/usr/dmr/www/chist.html"
+  },
+  {
+    "id": "fact:hello-world",
+    "category": "programming",
+    "title": "'Hello, world' first appeared in a 1972 B tutorial",
+    "summary": "Brian Kernighan used the phrase in a tutorial for the B language, before it became famous through The C Programming Language. The original example simply printed the string and exited.",
+    "whyItMatters": "It endures because it verifies the entire toolchain, not just the language syntax.",
+    "sourceName": "Bell Labs",
+    "sourceUrl": "https://www.bell-labs.com/usr/dmr/www/btut.html"
+  },
+  {
+    "id": "fact:linux-announcement",
+    "category": "open-source",
+    "title": "Linux was announced as a hobby that would not be big",
+    "summary": "In August 1991 Linus Torvalds posted to comp.os.minix describing a free operating system, adding that it was 'just a hobby, won't be big and professional like gnu'. The first release followed weeks later.",
+    "whyItMatters": "The post is a useful corrective to the idea that impactful projects start with grand plans.",
+    "sourceName": "Usenet Archive",
+    "sourceUrl": "https://groups.google.com/g/comp.os.minix/c/dlNtH7RRrGA/m/SwRavCzVE7gJ"
+  },
+  {
+    "id": "fact:transformer-paper",
+    "category": "ai",
+    "title": "Every major LLM traces back to one 2017 paper",
+    "summary": "'Attention Is All You Need' introduced the transformer, discarding recurrence and convolution in favour of self-attention. The original target task was machine translation.",
+    "whyItMatters": "The architecture parallelises across sequence positions, which is what made training at today's scale feasible.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "id": "fact:bpe-tokenization",
+    "category": "ai",
+    "title": "LLM tokenizers borrow a 1990s compression algorithm",
+    "summary": "Byte pair encoding was originally a data compression technique, repurposed for neural machine translation in 2015 to handle rare and unseen words. Most current models still use a variant of it.",
+    "whyItMatters": "It explains why token counts differ so much between English, code, and other languages.",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/1508.07909"
+  },
+  {
+    "id": "fact:kubernetes-borg",
+    "category": "cloud",
+    "title": "Kubernetes is a public rewrite of Google's Borg",
+    "summary": "Google ran containerised workloads internally on Borg for more than a decade before publishing a paper on it in 2015. Kubernetes was built by several of the same engineers.",
+    "whyItMatters": "Pods, labels, and controllers all map onto lessons documented in the Borg paper.",
+    "sourceName": "Google Research",
+    "sourceUrl": "https://research.google/pubs/large-scale-cluster-management-at-google-with-borg/"
+  },
+  {
+    "id": "fact:raft",
+    "category": "computer-science",
+    "title": "Raft was designed primarily to be understandable",
+    "summary": "Diego Ongaro and John Ousterhout set out to build a consensus algorithm equivalent to Paxos but easier to teach. The paper includes a user study measuring how well students learned each one.",
+    "whyItMatters": "etcd, Consul, and CockroachDB all chose Raft, so its design shapes much of modern infrastructure.",
+    "sourceName": "Raft",
+    "sourceUrl": "https://raft.github.io/raft.pdf"
+  },
+  {
+    "id": "fact:mapreduce",
+    "category": "computer-science",
+    "title": "MapReduce turned two functional primitives into an industry",
+    "summary": "Google's 2004 paper described expressing large-scale computation as map and reduce steps, with the framework handling distribution and failure. Hadoop was a direct open source response.",
+    "whyItMatters": "It established that hiding fault tolerance behind a simple API is often worth the loss of expressiveness.",
+    "sourceName": "Google Research",
+    "sourceUrl": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/"
+  },
+  {
+    "id": "fact:goto-harmful",
+    "category": "software-engineering",
+    "title": "The famous 'considered harmful' title was an editor's idea",
+    "summary": "Dijkstra's 1968 letter argued that unrestricted goto statements make program correctness hard to reason about. The provocative title was supplied by Communications of the ACM editor Niklaus Wirth.",
+    "whyItMatters": "The underlying argument, that control flow should mirror program structure, still drives language design.",
+    "sourceName": "ACM",
+    "sourceUrl": "https://dl.acm.org/doi/10.1145/362929.362947"
+  },
+  {
+    "id": "fact:p-vs-np",
+    "category": "computer-science",
+    "title": "P versus NP carries a one million dollar prize",
+    "summary": "The Clay Mathematics Institute lists it among the seven Millennium Prize Problems. It asks whether every problem whose solution can be verified quickly can also be solved quickly.",
+    "whyItMatters": "Most practical cryptography assumes the answer is no, without any proof that it is.",
+    "sourceName": "Clay Mathematics Institute",
+    "sourceUrl": "https://www.claymath.org/millennium/p-vs-np/"
+  },
+  {
+    "id": "fact:rsa-paper",
+    "category": "security",
+    "title": "RSA rests on the difficulty of factoring, not on secrecy",
+    "summary": "The 1977 paper by Rivest, Shamir and Adleman published the full algorithm openly. Security comes from the cost of factoring large semiprimes, not from hiding the method.",
+    "whyItMatters": "It is the canonical example of Kerckhoffs's principle: only the key should need to be secret.",
+    "sourceName": "ACM",
+    "sourceUrl": "https://dl.acm.org/doi/10.1145/359340.359342"
+  },
+  {
+    "id": "fact:sha1-collision",
+    "category": "security",
+    "title": "SHA-1 was broken with two PDFs that hash identically",
+    "summary": "In 2017 researchers at CWI Amsterdam and Google produced the first practical SHA-1 collision, publishing two different PDF files with the same digest. The attack required roughly nine quintillion computations.",
+    "whyItMatters": "It moved SHA-1 deprecation from theoretical advice to an urgent migration for signatures and certificates.",
+    "sourceName": "SHAttered",
+    "sourceUrl": "https://shattered.io/"
+  },
+  {
+    "id": "fact:heartbleed",
+    "category": "security",
+    "title": "Heartbleed was a missing bounds check",
+    "summary": "CVE-2014-0160 let an attacker request more bytes than they had sent in a TLS heartbeat, and OpenSSL returned adjacent memory. Private keys and session data could leak with no trace in logs.",
+    "whyItMatters": "A single unvalidated length field in widely trusted code compromised a large share of the internet.",
+    "sourceName": "Heartbleed",
+    "sourceUrl": "https://heartbleed.com/"
+  },
+  {
+    "id": "fact:log4shell",
+    "category": "security",
+    "title": "Log4Shell turned logging a string into remote code execution",
+    "summary": "CVE-2021-44228 abused Log4j's expression substitution, which could trigger a JNDI lookup to an attacker-controlled server. Simply logging a user-supplied header was enough to be exploited.",
+    "whyItMatters": "Any feature that interprets logged data, rather than merely recording it, is an attack surface.",
+    "sourceName": "NIST NVD",
+    "sourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2021-44228"
+  },
+  {
+    "id": "fact:xz-backdoor",
+    "category": "security",
+    "title": "The xz backdoor was planted over two years of legitimate contributions",
+    "summary": "CVE-2024-3094 involved a maintainer who built trust in the xz-utils project before introducing obfuscated malicious code into release tarballs. It targeted SSH authentication and was caught by a developer investigating a performance anomaly.",
+    "whyItMatters": "It shifted supply chain concern from dependency versions to the social trust model behind maintainership.",
+    "sourceName": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094"
+  },
+  {
+    "id": "fact:two-hard-things",
+    "category": "software-engineering",
+    "title": "The two hard things in computer science are attributed to Phil Karlton",
+    "summary": "The line about cache invalidation and naming things has circulated for decades, and Martin Fowler traced it to the Netscape engineer. No original written source has ever surfaced.",
+    "whyItMatters": "Both problems are hard for the same reason: they depend on context the code cannot see.",
+    "sourceName": "Martin Fowler",
+    "sourceUrl": "https://martinfowler.com/bliki/TwoHardThings.html"
+  },
+  {
+    "id": "fact:conways-law",
+    "category": "software-engineering",
+    "title": "Conway's Law came from a paper rejected by Harvard Business Review",
+    "summary": "Melvin Conway argued in 1967 that systems mirror the communication structures of the organisations that build them. The paper was turned down before being published elsewhere.",
+    "whyItMatters": "It implies reorganising teams is sometimes the only realistic way to change an architecture.",
+    "sourceName": "Melvin Conway",
+    "sourceUrl": "https://www.melconway.com/Home/Conways_Law.html"
+  },
+  {
+    "id": "fact:postels-law",
+    "category": "computer-science",
+    "title": "Postel's law is now considered partly harmful",
+    "summary": "The robustness principle told implementers to be conservative in what they send and liberal in what they accept. Later analysis argued that lenient parsers entrench bugs and create security holes.",
+    "whyItMatters": "Strict parsing at the boundary is the modern default, especially for anything security relevant.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc761"
+  },
+  {
+    "id": "fact:floating-point",
+    "category": "programming",
+    "title": "0.1 plus 0.2 is not 0.3 in almost every language",
+    "summary": "Binary floating point cannot represent 0.1 or 0.2 exactly, so the sum lands slightly above 0.3. This is a property of IEEE 754, not a bug in any particular language.",
+    "whyItMatters": "Money and other exact quantities belong in integers or decimal types, never in floats.",
+    "sourceName": "Python Documentation",
+    "sourceUrl": "https://docs.python.org/3/tutorial/floatingpoint.html"
+  },
+  {
+    "id": "fact:base64-overhead",
+    "category": "computer-science",
+    "title": "Base64 always inflates data by about a third",
+    "summary": "RFC 4648 encodes every three bytes as four ASCII characters, a fixed 33 percent overhead before padding. It exists to move binary data through text-only channels safely.",
+    "whyItMatters": "Inlining large images as base64 data URLs measurably increases payload size over serving the raw bytes.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc4648"
+  },
+  {
+    "id": "fact:uuid-v7",
+    "category": "databases",
+    "title": "UUID version 7 was standardised to fix database index churn",
+    "summary": "RFC 9562 added time-ordered UUIDs alongside the familiar random version 4. The leading timestamp makes newly generated identifiers sort naturally.",
+    "whyItMatters": "Random primary keys scatter B-tree writes; time-ordered ones keep inserts near the right edge of the index.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc9562"
+  },
+  {
+    "id": "fact:http3-udp",
+    "category": "web",
+    "title": "HTTP/3 abandoned TCP entirely",
+    "summary": "RFC 9114 defines HTTP over QUIC, which runs on UDP and implements its own loss recovery and encryption. Streams are independent, so one lost packet no longer stalls the others.",
+    "whyItMatters": "It removes head-of-line blocking at the transport layer, which HTTP/2 could not fix on its own.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc9114"
+  },
+  {
+    "id": "fact:tls13",
+    "category": "security",
+    "title": "TLS 1.3 removed more than it added",
+    "summary": "RFC 8446 deleted RSA key transport, static Diffie-Hellman, compression, and most legacy ciphers. The handshake also dropped to a single round trip.",
+    "whyItMatters": "Cutting configuration options eliminated whole families of downgrade and misconfiguration attacks.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc8446"
+  },
+  {
+    "id": "fact:semver",
+    "category": "software-engineering",
+    "title": "Semantic versioning is a specification, not a convention",
+    "summary": "SemVer defines precise rules for when major, minor, and patch numbers must change, including how pre-release and build metadata compare. It was written by Tom Preston-Werner.",
+    "whyItMatters": "Dependency resolvers rely on those exact comparison rules, so version strings are executable policy.",
+    "sourceName": "SemVer",
+    "sourceUrl": "https://semver.org/"
+  },
+  {
+    "id": "fact:gofmt",
+    "category": "programming",
+    "title": "Go deliberately made its formatting non-negotiable",
+    "summary": "The Go proverbs state that gofmt's style is no one's favourite, yet gofmt is everyone's favourite. Shipping one canonical formatter ended style debates in the ecosystem.",
+    "whyItMatters": "Prettier, rustfmt, and Black all followed the same reasoning: consistency beats individual preference.",
+    "sourceName": "Go Proverbs",
+    "sourceUrl": "https://go-proverbs.github.io/"
+  },
+  {
+    "id": "fact:rust-ownership",
+    "category": "programming",
+    "title": "Rust achieves memory safety with no garbage collector",
+    "summary": "Ownership, borrowing, and lifetimes are checked entirely at compile time, so freeing memory needs no runtime bookkeeping. Violations become compile errors rather than crashes.",
+    "whyItMatters": "It makes systems-level performance available without the classes of bugs that dominate CVE databases.",
+    "sourceName": "The Rust Book",
+    "sourceUrl": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+  },
+  {
+    "id": "fact:linux-namespaces",
+    "category": "cloud",
+    "title": "Containers are not a kernel feature called 'containers'",
+    "summary": "What we call a container is a process using Linux namespaces for isolation and cgroups for resource limits. The kernel has no single container object.",
+    "whyItMatters": "Understanding this makes container escape vulnerabilities and debugging behaviour far less mysterious.",
+    "sourceName": "Linux man-pages",
+    "sourceUrl": "https://man7.org/linux/man-pages/man7/namespaces.7.html"
+  },
+  {
+    "id": "fact:json-spec",
+    "category": "web",
+    "title": "JSON has no comments because Douglas Crockford removed them",
+    "summary": "Comments were in early JSON but were dropped when people began using them to carry parsing directives. RFC 8259 defines the final grammar, which is small enough to fit on one page.",
+    "whyItMatters": "It is why configuration formats keep reinventing JSON with comments, from JSON5 to JSONC.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc8259"
+  },
+  {
+    "id": "fact:webassembly",
+    "category": "web",
+    "title": "WebAssembly became the fourth official web language in 2019",
+    "summary": "The W3C recommended Wasm alongside HTML, CSS, and JavaScript. It defines a portable binary instruction format with a sandboxed execution model.",
+    "whyItMatters": "The same bytecode now runs outside browsers, in edge runtimes and plugin systems.",
+    "sourceName": "W3C",
+    "sourceUrl": "https://www.w3.org/press-releases/2019/wasm/"
+  },
+  {
+    "id": "fact:nodejs-eventloop",
+    "category": "programming",
+    "title": "Node.js is single-threaded only for your JavaScript",
+    "summary": "The event loop runs your code on one thread, but libuv maintains a worker pool that handles file system calls, DNS, and some crypto operations. Network I/O uses the operating system's async facilities instead.",
+    "whyItMatters": "CPU-bound work blocks everything, while I/O-bound work scales well, which explains most Node performance advice.",
+    "sourceName": "Node.js",
+    "sourceUrl": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick"
+  },
+  {
+    "id": "fact:typescript-launch",
+    "category": "programming",
+    "title": "TypeScript was designed by the creator of C# and Delphi",
+    "summary": "Anders Hejlsberg led the project at Microsoft, first announced publicly in 2012. Its structural type system was chosen to describe existing JavaScript rather than replace it.",
+    "whyItMatters": "Types are erased at compile time, so TypeScript can never affect runtime behaviour on its own.",
+    "sourceName": "Microsoft",
+    "sourceUrl": "https://devblogs.microsoft.com/typescript/announcing-typescript-1-0/"
+  },
+  {
+    "id": "fact:git-sha256",
+    "category": "devtools",
+    "title": "Git has a documented plan to move off SHA-1",
+    "summary": "The hash function transition design describes interoperability between SHA-1 and SHA-256 repositories. Git also added collision detection to its SHA-1 implementation after the SHAttered attack.",
+    "whyItMatters": "Object identity is the foundation of Git, so changing the hash touches nearly every part of the system.",
+    "sourceName": "Git Documentation",
+    "sourceUrl": "https://git-scm.com/docs/hash-function-transition"
+  },
+  {
+    "id": "fact:mother-of-all-demos",
+    "category": "computer-science",
+    "title": "The 1968 'Mother of All Demos' previewed the next fifty years",
+    "summary": "Douglas Engelbart demonstrated the mouse, hypertext, screen windowing, version control, and real-time collaborative editing in a single ninety-minute session. Most of it would not ship commercially for decades.",
+    "whyItMatters": "Almost every interface convention you use daily appeared in one demonstration before the internet existed.",
+    "sourceName": "Doug Engelbart Institute",
+    "sourceUrl": "https://www.dougengelbart.org/content/view/209/"
+  },
+  {
+    "id": "fact:arpanet-lo",
+    "category": "computer-science",
+    "title": "The first internet message was 'LO' because the system crashed",
+    "summary": "In October 1969 a team at UCLA tried to type LOGIN to a machine at Stanford. The connection failed after two characters.",
+    "whyItMatters": "The first recorded network event was a partial failure, which sets an honest tone for distributed systems.",
+    "sourceName": "UCLA Samueli",
+    "sourceUrl": "https://samueli.ucla.edu/ucla-to-celebrate-50th-anniversary-of-first-internet-message/"
+  },
+  {
+    "id": "fact:dns-1987",
+    "category": "computer-science",
+    "title": "Before DNS, the whole internet shared one hosts file",
+    "summary": "Hostnames were distributed as a single HOSTS.TXT file fetched from a central machine. RFC 1034 and 1035 replaced it in 1987 with a hierarchical, delegated system.",
+    "whyItMatters": "The delegation model is why DNS scaled, and why caching and TTLs sit at the heart of its behaviour.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc1035"
+  },
+  {
+    "id": "fact:shannon",
+    "category": "computer-science",
+    "title": "A single 1948 paper created information theory",
+    "summary": "Claude Shannon's 'A Mathematical Theory of Communication' defined the bit as a unit of information and established limits on lossless compression and reliable transmission over noisy channels.",
+    "whyItMatters": "Every codec, error-correcting code, and compression format operates inside the bounds it set.",
+    "sourceName": "Bell Labs",
+    "sourceUrl": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+  },
+  {
+    "id": "fact:amdahl",
+    "category": "computer-science",
+    "title": "Amdahl's law caps what parallelism can ever buy you",
+    "summary": "Speedup is bounded by the fraction of work that must remain sequential. If ten percent of a program is serial, no number of cores gets you past a tenfold improvement.",
+    "whyItMatters": "It is the reason profiling beats adding threads, and why removing serialisation matters more than adding hardware.",
+    "sourceName": "ACM",
+    "sourceUrl": "https://dl.acm.org/doi/10.1145/1465482.1465560"
+  },
+  {
+    "id": "fact:mythical-man-month",
+    "category": "software-engineering",
+    "title": "Adding people to a late project makes it later",
+    "summary": "Fred Brooks formulated this from experience managing IBM's OS/360. Communication paths grow quadratically with team size while onboarding consumes the existing team's time.",
+    "whyItMatters": "It reframes team scaling as a coordination cost problem rather than a capacity problem.",
+    "sourceName": "IEEE Computer Society",
+    "sourceUrl": "https://www.computer.org/publications/tech-news/events/what-we-know-we-dont-know"
+  },
+  {
+    "id": "fact:falsehoods-names",
+    "category": "software-engineering",
+    "title": "Almost every assumption about personal names is wrong",
+    "summary": "Patrick McKenzie's list catalogues assumptions that break in practice: that people have a first and last name, that names fit ASCII, that they never change. Each one has caused real production bugs.",
+    "whyItMatters": "It is the fastest way to learn why a single 'full name' text field is usually the right design.",
+    "sourceName": "Kalzumeus",
+    "sourceUrl": "https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/"
+  },
+  {
+    "id": "fact:curl-ubiquity",
+    "category": "open-source",
+    "title": "curl runs in an estimated twenty billion installations",
+    "summary": "Daniel Stenberg's project ships in cars, televisions, printers, games consoles, and every major operating system. It has been maintained since 1998, largely by one person for much of that time.",
+    "whyItMatters": "Critical infrastructure is often maintained by a handful of unpaid people, which is a supply chain reality.",
+    "sourceName": "curl",
+    "sourceUrl": "https://curl.se/docs/companies.html"
+  },
+  {
+    "id": "fact:fsf-1985",
+    "category": "open-source",
+    "title": "The GNU project started before Linux existed",
+    "summary": "Richard Stallman announced GNU in 1983 and founded the Free Software Foundation in 1985, aiming to build a complete free Unix. The kernel was the missing piece that Linux eventually filled.",
+    "whyItMatters": "The compiler, shell, and core utilities most Linux systems depend on came from that earlier effort.",
+    "sourceName": "Free Software Foundation",
+    "sourceUrl": "https://www.fsf.org/about/"
+  },
+  {
+    "id": "fact:vim-charityware",
+    "category": "devtools",
+    "title": "Vim is charityware",
+    "summary": "Bram Moolenaar released Vim free of charge while asking users to donate to children in Uganda. The :help uganda command inside the editor explains the request.",
+    "whyItMatters": "It is an unusual funding model embedded directly in the software's documentation.",
+    "sourceName": "Vim",
+    "sourceUrl": "https://www.vim.org/iccf/"
+  },
+  {
+    "id": "fact:ipv6-adoption",
+    "category": "cloud",
+    "title": "IPv6 was standardised in 1998 and is still rolling out",
+    "summary": "The current specification, RFC 8200, replaced the 1998 original in 2017. Adoption has been gradual because IPv4 and IPv6 are not directly interoperable.",
+    "whyItMatters": "Dual-stack complexity, not the protocol itself, is what most networking bugs at this layer come from.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc8200"
+  },
+  {
+    "id": "fact:tcp-handshake",
+    "category": "computer-science",
+    "title": "TCP's three-way handshake exists to agree on sequence numbers",
+    "summary": "RFC 793 specifies SYN, SYN-ACK, and ACK so both sides exchange and acknowledge initial sequence numbers. Random initial values also make blind injection attacks harder.",
+    "whyItMatters": "That round trip is a fixed latency cost, which is exactly what QUIC's zero round trip resumption targets.",
+    "sourceName": "IETF",
+    "sourceUrl": "https://www.rfc-editor.org/rfc/rfc793"
+  },
+  {
+    "id": "fact:alexnet",
+    "category": "ai",
+    "title": "Deep learning's breakout moment was a 2012 image contest",
+    "summary": "AlexNet won ImageNet with an error rate far below the runner-up, using GPUs to train a convolutional network. The result redirected the field almost immediately.",
+    "whyItMatters": "It established that available compute, not just algorithms, gates progress in machine learning.",
+    "sourceName": "NeurIPS",
+    "sourceUrl": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+  },
+  {
+    "id": "fact:turing-1936",
+    "category": "computer-science",
+    "title": "Turing proved some problems are unsolvable before computers existed",
+    "summary": "His 1936 paper introduced an abstract machine and showed no general procedure can decide whether an arbitrary program halts. The machine was a proof device, not a proposed design.",
+    "whyItMatters": "It sets a hard limit on what static analysis and type checkers can ever guarantee.",
+    "sourceName": "London Mathematical Society",
+    "sourceUrl": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/plms/s2-42.1.230"
+  },
+  {
+    "id": "fact:ibm-sequel",
+    "category": "databases",
+    "title": "SQL was originally called SEQUEL",
+    "summary": "IBM researchers built it for System R in the 1970s as a language non-programmers could use to query relational data. The name was shortened after a trademark conflict.",
+    "whyItMatters": "The goal of readability by non-specialists explains SQL's verbose, English-like syntax.",
+    "sourceName": "IBM",
+    "sourceUrl": "https://www.ibm.com/history/relational-database"
+  }
+]

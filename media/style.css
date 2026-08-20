@@ -1,0 +1,241 @@
+:root {
+  --card-gap: 10px;
+  --bar-height: 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--vscode-font-family);
+  font-size: var(--vscode-font-size);
+  color: var(--vscode-foreground);
+  background: var(--vscode-sideBar-background, var(--vscode-editor-background));
+}
+
+.bar {
+  height: var(--bar-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 12px;
+  border-bottom: 1px solid var(--vscode-widget-border, transparent);
+}
+
+.wordmark {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  opacity: 0.55;
+}
+
+.bar-status {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  opacity: 0.55;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.feed {
+  /* Positioned so cards report offsetTop relative to the scroll container,
+     which is what the keyboard navigation compares against. */
+  position: relative;
+  height: calc(100% - var(--bar-height));
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  outline: none;
+  scrollbar-width: thin;
+}
+
+.card {
+  min-height: calc(100vh - var(--bar-height));
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 24px 18px 28px;
+  border-bottom: 1px solid var(--vscode-widget-border, rgba(128, 128, 128, 0.18));
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vscode-descriptionForeground);
+}
+
+.kind {
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px solid var(--vscode-widget-border, rgba(128, 128, 128, 0.35));
+  color: var(--vscode-textLink-foreground);
+  letter-spacing: 0.1em;
+}
+
+.card-meta .dot {
+  opacity: 0.4;
+}
+
+.card h1 {
+  margin: 0;
+  font-size: 1.28em;
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.97em;
+  line-height: 1.62;
+  color: var(--vscode-foreground);
+  opacity: 0.92;
+}
+
+.matters {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-left: 10px;
+  border-left: 2px solid var(--vscode-textLink-foreground);
+  opacity: 0.85;
+}
+
+.matters .label {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vscode-descriptionForeground);
+}
+
+.matters p {
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.meme-body {
+  margin: 0;
+  padding: 14px;
+  border: 1px solid var(--vscode-widget-border, rgba(128, 128, 128, 0.28));
+  border-radius: 4px;
+  background: var(--vscode-textCodeBlock-background, rgba(128, 128, 128, 0.08));
+  font-family: var(--vscode-editor-font-family);
+  font-size: 0.86em;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+.card-source {
+  margin-top: 2px;
+  padding-top: 12px;
+  border-top: 1px solid var(--vscode-widget-border, rgba(128, 128, 128, 0.18));
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card-source .label {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vscode-descriptionForeground);
+}
+
+.card-source .name {
+  font-size: 0.9em;
+}
+
+.source-link {
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--vscode-textLink-foreground);
+  font-family: inherit;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.source-link:hover {
+  color: var(--vscode-textLink-activeForeground);
+  text-decoration: underline;
+}
+
+.source-link:focus-visible {
+  outline: 1px solid var(--vscode-focusBorder);
+  outline-offset: 2px;
+}
+
+.no-source {
+  font-size: 0.85em;
+  color: var(--vscode-descriptionForeground);
+}
+
+.sentinel {
+  height: 1px;
+  flex: none;
+}
+
+.footer {
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px 18px 40px;
+  text-align: center;
+  color: var(--vscode-descriptionForeground);
+  font-size: 0.88em;
+}
+
+.footer.snap {
+  min-height: calc(100vh - var(--bar-height));
+  scroll-snap-align: start;
+}
+
+.footer button {
+  padding: 4px 12px;
+  border: 1px solid var(--vscode-button-border, transparent);
+  border-radius: 2px;
+  background: var(--vscode-button-secondaryBackground, transparent);
+  color: var(--vscode-button-secondaryForeground, var(--vscode-foreground));
+  font-family: inherit;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.footer button:hover {
+  background: var(--vscode-button-secondaryHoverBackground, rgba(128, 128, 128, 0.12));
+}
+
+.hint {
+  font-size: 0.82em;
+  opacity: 0.7;
+}
+
+.notice {
+  margin: 0 18px 4px;
+  padding: 6px 10px;
+  border-left: 2px solid var(--vscode-editorWarning-foreground, #cca700);
+  font-size: 0.82em;
+  color: var(--vscode-descriptionForeground);
+}
