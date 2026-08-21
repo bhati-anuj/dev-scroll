@@ -30,7 +30,7 @@ export async function fetchWithTimeout(
       signal: controller.signal,
       headers: {
         accept,
-        'user-agent': 'dev-pulse-vscode-extension'
+        'user-agent': 'devscroll-vscode-extension'
       }
     });
     if (!response.ok) {

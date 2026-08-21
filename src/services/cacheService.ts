@@ -6,8 +6,8 @@ interface CachedPage {
   items: TechContent[];
 }
 
-const FIRST_PAGE_KEY = 'devPulse.cache.firstPage';
-const SEEN_KEY = 'devPulse.seenIds';
+const FIRST_PAGE_KEY = 'devScroll.cache.firstPage';
+const SEEN_KEY = 'devScroll.seenIds';
 const SEEN_LIMIT = 800;
 
 /**

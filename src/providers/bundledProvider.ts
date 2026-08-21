@@ -45,7 +45,7 @@ abstract class BundledProvider implements ContentProvider {
       const raw: unknown = JSON.parse(new TextDecoder().decode(bytes));
       this.cache = this.parse(raw);
     } catch (error) {
-      console.error(`Dev Pulse: could not load ${this.fileName}`, error);
+      console.error(`Dev Scroll: could not load ${this.fileName}`, error);
       this.cache = [];
     }
     return this.cache;
@@ -125,7 +125,7 @@ export class MemeProvider extends BundledProvider {
         category: 'fun',
         title: entry.title,
         summary: entry.summary,
-        sourceName: 'Dev Pulse',
+        sourceName: 'Dev Scroll',
         // Memes are original, so there is no external source to link to.
         sourceUrl: ''
       });

@@ -114,7 +114,7 @@ export class FeedService {
         if (provider.requiresNetwork) {
           networkFailures += 1;
         }
-        console.warn(`Dev Pulse: ${provider.id} page ${page} failed`, result.reason);
+        console.warn(`Dev Scroll: ${provider.id} page ${page} failed`, result.reason);
         return;
       }
       const valid = result.value.filter(isRenderable);
@@ -177,7 +177,7 @@ interface Settings {
 }
 
 function readSettings(): Settings {
-  const config = vscode.workspace.getConfiguration('devPulse');
+  const config = vscode.workspace.getConfiguration('devScroll');
   return {
     enableNetwork: config.get<boolean>('enableNetwork', true),
     categories: config.get<string[]>('categories', []).filter(isCategory),

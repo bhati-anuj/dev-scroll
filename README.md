@@ -24,13 +24,13 @@ No account, no login, no API keys, no configuration required.
 Grab the `.vsix` and sideload it.
 
 ```bash
-code --install-extension dev-scroll-0.1.0.vsix
+code --install-extension devscroll-0.1.0.vsix
 ```
 
 In Cursor, use `Extensions: Install from VSIX...` from the Command Palette, or:
 
 ```bash
-cursor --install-extension dev-scroll-0.1.0.vsix
+cursor --install-extension devscroll-0.1.0.vsix
 ```
 
 Then click the Scroll icon in the activity bar, or run `Dev Scroll: Open`.
@@ -109,7 +109,7 @@ Press `F5` to launch an Extension Development Host, then open Dev Scroll from th
 npx @vscode/vsce package
 ```
 
-This produces `dev-scroll-0.1.0.vsix` in the project root.
+This produces `devscroll-0.1.0.vsix` in the project root.
 
 ## Project structure
 

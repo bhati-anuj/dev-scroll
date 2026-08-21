@@ -14,7 +14,7 @@ export function isSafeSourceUrl(url: string): boolean {
 
 export async function openSource(url: string): Promise<void> {
   if (!isSafeSourceUrl(url)) {
-    void vscode.window.showWarningMessage('Dev Pulse: this item has no linkable source.');
+    void vscode.window.showWarningMessage('Dev Scroll: this item has no linkable source.');
     return;
   }
   await vscode.env.openExternal(vscode.Uri.parse(url));

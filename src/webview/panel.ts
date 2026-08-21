@@ -26,8 +26,8 @@ type InboundMessage =
   | { type: 'activeItem'; url: string }
   | { type: 'enrich'; id: string; url: string };
 
-export class DevPulseViewProvider implements vscode.WebviewViewProvider {
-  public static readonly viewType = 'devPulse.feed';
+export class DevScrollViewProvider implements vscode.WebviewViewProvider {
+  public static readonly viewType = 'devScroll.feed';
 
   private view: vscode.WebviewView | undefined;
   private activeSourceUrl = '';
@@ -89,7 +89,7 @@ export class DevPulseViewProvider implements vscode.WebviewViewProvider {
 
   openCurrentSource(): void {
     if (!isSafeSourceUrl(this.activeSourceUrl)) {
-      void vscode.window.showInformationMessage('Dev Pulse: the current item has no linkable source.');
+      void vscode.window.showInformationMessage('Dev Scroll: the current item has no linkable source.');
       return;
     }
     void openSource(this.activeSourceUrl);
@@ -123,7 +123,7 @@ export class DevPulseViewProvider implements vscode.WebviewViewProvider {
         replace: isFirst
       });
     } catch (error) {
-      console.error('Dev Pulse: failed to build a batch', error);
+      console.error('Dev Scroll: failed to build a batch', error);
       await this.post({
         type: 'error',
         message: 'Could not load content. Check your connection, then refresh.'
@@ -153,11 +153,11 @@ export class DevPulseViewProvider implements vscode.WebviewViewProvider {
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src ${webview.cspSource}; script-src 'nonce-${nonce}'; font-src ${webview.cspSource};">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link href="${styleUri}" rel="stylesheet">
-<title>Dev Pulse</title>
+<title>Dev Scroll</title>
 </head>
 <body>
 <header class="bar">
-  <span class="wordmark">DEV PULSE</span>
+  <span class="wordmark">DEV SCROLL</span>
   <span class="bar-status" id="status"></span>
 </header>
 <main id="feed" class="feed" tabindex="0"></main>

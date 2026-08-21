@@ -23,7 +23,7 @@ export async function fetchDescription(url: string): Promise<string | undefined>
   try {
     description = await read(url);
   } catch (error) {
-    console.warn(`Dev Pulse: could not enrich ${url}`, error);
+    console.warn(`Dev Scroll: could not enrich ${url}`, error);
   }
 
   if (cache.size >= CACHE_LIMIT) {
@@ -46,7 +46,7 @@ async function read(url: string): Promise<string | null> {
       redirect: 'follow',
       headers: {
         accept: 'text/html',
-        'user-agent': 'dev-pulse-vscode-extension'
+        'user-agent': 'devscroll-vscode-extension'
       }
     });
 
